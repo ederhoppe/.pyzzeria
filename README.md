@@ -1,4 +1,4 @@
-# 🍕 .pyzzeria -Descripción
+# Descripción
 
 Este script es un programa interactivo por consola que simula la toma de pedidos en una pizzería virtual (`.pyzzeria`). Solicita los datos del usuario, valida si desea ordenar y recopila las especificaciones del pedido para al final mostrar un resumen detallado y personalizado.
 
